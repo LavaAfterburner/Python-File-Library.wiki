@@ -2,7 +2,7 @@
 The Folder class offers a method to flatten an entire folder structure.
 
 ---
-### Basic Flattening of a folder
+## Basic Flattening of a folder
 We create the folder structure:
 ```
 example
@@ -34,7 +34,7 @@ d.collapse()
 ```
 
 ---
-### Flattening with a rename
+## Flattening with a rename
 Now we have this folder structure:
 ```
 example
@@ -80,7 +80,7 @@ The magic happens here: `rename_func="%B %C[-]%E` FL is able to execute special 
 Read more about renaming commands here.
 
 ---
-### Flattening with a normal renaming function
+## Flattening with a normal renaming function
 Once again we have the following folder structure:
 ```
 example
