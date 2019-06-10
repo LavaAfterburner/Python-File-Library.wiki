@@ -72,7 +72,7 @@ example
 └── c test-temp.txt
 ```
 
-The magic happens here: `rename_func="%B %C[-]%E` FL is able to execute special commands on a string renaming function:
+The magic happens here: `rename_func="%B %C[-]%E"` FL is able to execute special commands on a string renaming function:
 -   `%B` - Name of the file (without extension type) or folder
 -   `%E` - Extension type of the file (with .)
 -   `%C[...]` - Collapsed folder names joined with the given sequence between `[` and `]`
