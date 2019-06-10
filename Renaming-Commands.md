@@ -56,7 +56,7 @@ Renaming commands begin with a `%` followed by one or more characters. They are 
 To use the Time commands you have to add a [datetime formatting code](http://strftime.org/). E.g.
 
 ```python
-"%TCf-TCm-TCY" # "09-06-2019"
+"%TCd-TCm-TCY" # "09-06-2019"
 "%B %TMY" # "MyFile 2019"
 ``` 
 
