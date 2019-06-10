@@ -4,7 +4,7 @@
 
 
 ## Features
-* Collapsing folders (flattening)
+* [Collapsing folders (flattening)](https://github.com/LavaAfterburner/Python-File-Library/wiki/Folder-Collapse)
 * Recursively removing folders
 * Copying folders and files
 * Moving folders and files
