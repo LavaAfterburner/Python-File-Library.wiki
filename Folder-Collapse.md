@@ -23,7 +23,7 @@ example
 
 We can achieve that with the following code:
 ```python
-from lf import File, Folder, Example
+from fl import File, Folder, Example
 
 # Create the example folder structure
 Example.create_simple_nested()
@@ -51,7 +51,7 @@ example
 Flattening it normally will not work, because the file `a.txt` and `b.txt` would exist multiple times in the same folder. So to avoid that, the collapse method can take an optional renaming function:
 
 ```python
-from lf import File, Folder, Example
+from fl import File, Folder, Example
 
 # Create the example folder structure
 Example.create_nested_with_duplicates()
@@ -96,7 +96,7 @@ example
 
 ... but this time we don't want to use the special string commands for renaming, but another function that we define ourselves:
 ```python
-from lf import File, Folder, Example
+from fl import File, Folder, Example
 
 def do_rename(file, collapsed) -> str:
     name = file.get_basename()
