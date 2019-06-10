@@ -77,7 +77,7 @@ The magic happens here: `rename_func="%B %C[-]%E` FL is able to execute special 
 -   `%E` - Extension type of the file (with .)
 -   `%C[...]` - Collapsed folder names joined with the given sequence between `[` and `]`
 
-Read more about renaming commands here.
+Read more about renaming commands [here](https://github.com/LavaAfterburner/Python-File-Library/wiki/Renaming-Commands).
 
 ---
 ## Flattening with a normal renaming function
