@@ -1,6 +1,6 @@
 # The SafeGuard
 
-The SafeGuard is a class used to avoid dangerous mishaps (e.g. "delete the c drive please"). It's enabled by default
+The SafeGuard is a class used to avoid dangerous mishaps (e.g. "delete the c drive please"). It's enabled by default.
 It protects you from the following operations on folders that are "low level":
 
  - Delete
