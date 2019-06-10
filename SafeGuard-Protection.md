@@ -14,9 +14,9 @@ It protects you from the following operations on folders that are "low level":
 ---
 To **disable** the SafeGuard, add the following code at the beginning of your prorgam:
 ```python
-import lf
+import fl
 
-lf.SafeGuard.disable()
+fl.SafeGuard.disable()
 ```
 
 ### Which files are considered "low level":
