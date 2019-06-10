@@ -18,7 +18,7 @@ example
 
 We can achieve that with the following program:
 ```python
-from lf import File, Folder, Example
+from fl import File, Folder, Example
 
 # Create the example folder structure:  
 Example.create_nested_with_duplicates()
