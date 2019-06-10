@@ -20,7 +20,7 @@ fl.SafeGuard.disable()
 ```
 
 ### Which files are considered "low level":
-Folders that are withing the **depth 7** are considered "low level". That means, any file / folder where the count of folders containing the file / folder is less than or equal to 7
+Folders that are within the **depth 7** are considered "low level". That means, any file / folder where the count of folders containing the file / folder is less than or equal to 7
 
 E.g.
 ```
