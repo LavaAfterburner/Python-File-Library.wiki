@@ -106,7 +106,7 @@ def do_rename(file, collapsed) -> str:
 
     return name + " " + str(depth) + extension
 ```
-This function will add the number of folders that have been collapsed to the name. (The collapsed method of the folder passes the a list of the collapsed folders to the do_rename function)
+This function will add the number of folders that have been collapsed to the name. (The collapse method of the folder passes the a list of the collapsed folders to the do_rename function)
 To run:
 ```python
 # [...]
