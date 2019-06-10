@@ -1,3 +1,4 @@
+
 # Welcome to the Python-File-Library wiki!
 
 **FL** is a collection of classes to make working with files easier in an **OOP** style, enabling many **high level** operations on folders and files.
@@ -9,4 +10,4 @@
 * Copying folders and files
 * Moving folders and files
 * Renaming files / sub folders recursively of a folder
-* Custom renaming commands: e.g. `%B %C[-]%E`
+* [Custom renaming commands](https://github.com/LavaAfterburner/Python-File-Library/wiki/Renaming-Commands): e.g. `%B %C[-]%E`
